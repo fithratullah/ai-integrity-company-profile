@@ -381,6 +381,15 @@ ul { list-style: none; }
   padding-left: 40px;
 }
 
+/* Desktop: align the hero with the same 1160px column (24px gutters) as the navbar */
+@media (min-width: 1025px) {
+  .hero {
+    padding-left: max(24px, calc((100% - 1112px) / 2));
+    padding-right: max(24px, calc((100% - 1112px) / 2));
+  }
+  .hero-content { margin: 0 auto 0 0; }
+}
+
 .pipeline-card {
   background: rgba(255,255,255,.06);
   border: 1px solid rgba(255,255,255,.12);
