@@ -184,6 +184,9 @@ ul { list-style: none; }
   transition: color .2s, background .2s;
 }
 .nav-links a:hover { color: var(--teal); background: var(--gray-100); }
+/* Over the dark hero, before the navbar turns white */
+#navbar:not(.scrolled) .nav-links a { color: var(--white); }
+#navbar:not(.scrolled) .nav-links a:hover { background: rgba(255,255,255,.12); }
 
 .nav-cta {
   background: var(--teal) !important;
@@ -222,6 +225,7 @@ ul { list-style: none; }
   border-radius: 2px;
   transition: transform .3s;
 }
+#navbar:not(.scrolled) .hamburger span { background: var(--white); }
 
 .mobile-menu {
   display: none;
